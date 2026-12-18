@@ -1,0 +1,17 @@
+{
+  "name": "prj-okr-goal-setting-alignment",
+  "displayName": "Setting Measurable Quarterly OKRs Without Sandbagging or Vanity Metrics (Thiết lập OKR quý đo lường được, tránh chỉ số ảo và hạ chuẩn)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/prj-okr-goal-setting-alignment",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Setting Measurable Quarterly OKRs Without Sandbagging or Vanity Metrics | Thiết lập OKR quý đo lường được, tránh chỉ số ảo và hạ chuẩn - Thiết kế hệ thống OKR quý liên kết đa cấp dựa",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply prj-okr-goal-setting-alignment (Thiết lập OKR quý đo lường được, tránh chỉ số ảo và hạ chuẩn) to my current task",
+    "Validate inputs and checklist for prj-okr-goal-setting-alignment"
+  ]
+}
